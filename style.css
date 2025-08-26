@@ -1,0 +1,39 @@
+:root{
+  --brand:#ff9f1a;
+  --ink:#27435a;
+  --ink-2:#314a63;
+  --bg:#fff7e6;
+  --card:#ffffff;
+  --accent:#112345;
+  --ok:#2ecc71;
+  --ng:#ff4d4f;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+h1,h2{margin:.2rem 0}
+.topbar{position:sticky;top:0;z-index:10;background:linear-gradient(180deg,var(--brand),#ffb347);padding:10px 14px;border-bottom:2px solid #f3a33a}
+.brand{display:flex;align-items:center;gap:10px}
+.brand .logo{width:46px;height:46px;display:grid;place-items:center;border-radius:50%;overflow:hidden;background:#fff7}
+nav{display:flex;gap:8px;margin-top:8px}
+.tab{border:0;background:#fff;padding:.5rem .9rem;border-radius:12px;color:var(--ink-2);font-weight:700}
+.tab.active{background:#ffe7c1}
+.view{display:none;max-width:900px;margin:18px auto;padding:0 12px}
+.view.active{display:block}
+.card{background:var(--card);border-radius:16px;box-shadow:0 8px 30px #00000014;padding:18px}
+.hero h2{font-size:2rem}
+.cta-row{display:flex;gap:10px;flex-wrap:wrap}
+.primary{background:#ff8a00;color:#fff;border:0;border-radius:12px;padding:.8rem 1.1rem;font-weight:800}
+.secondary{background:#ffe7c1;color:var(--ink);border:0;border-radius:12px;padding:.7rem 1rem;font-weight:700}
+.ghost{background:#eef5ff;color:var(--ink);border:0;border-radius:12px;padding:.7rem 1rem}
+.hint{color:#6b7b8a}
+.quiz-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.prompt{background:var(--accent);color:#fff;border-radius:14px;padding:18px;font-size:1.5rem;text-align:center;min-height:84px;display:grid;place-items:center}
+.choices{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0}
+@media(min-width:640px){.choices{grid-template-columns:1fr 1fr}}
+.choice{background:#fff;border-radius:14px;padding:16px;font-size:1.15rem;border:2px solid #e9eef3}
+.choice.correct{border-color:var(--ok);box-shadow:0 0 0 3px #2ecc7133}
+.choice.wrong{border-color:var(--ng);box-shadow:0 0 0 3px #ff4d4f33}
+.choice:active{transform:scale(.99)}
+.toggle{display:flex;align-items:center;gap:6px}
+.footer-row{display:flex;justify-content:flex-end}
+.copy{text-align:center;color:#6c7a85;margin:24px 0}

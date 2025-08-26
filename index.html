@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Koala Nihongo | Greetings 30</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">
+      <!-- Embedded Koala SVG (no external image file needed) -->
+      <svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="80" cy="80" r="76" fill="#cfeff4"/>
+        <g transform="translate(20,28)">
+          <ellipse cx="28" cy="44" rx="22" ry="20" fill="#a5a5a5" stroke="#333" stroke-width="3"/>
+          <ellipse cx="92" cy="44" rx="22" ry="20" fill="#a5a5a5" stroke="#333" stroke-width="3"/>
+          <circle cx="60" cy="56" r="44" fill="#bfbfbf" stroke="#333" stroke-width="3"/>
+          <ellipse cx="60" cy="66" rx="14" ry="18" fill="#2c2c2c"/>
+          <path d="M40 78 q20 16 40 0" fill="none" stroke="#2c2c2c" stroke-width="6" stroke-linecap="round"/>
+          <path d="M42 52 q6-6 12 0M66 52 q6-6 12 0" fill="none" stroke="#2c2c2c" stroke-width="6" stroke-linecap="round"/>
+          <path d="M20 98 h80 v34 a44 44 0 0 1-80 0z" fill="#f39c12" stroke="#333" stroke-width="3"/>
+          <g fill="#fff9"><circle cx="40" cy="112" r="6"/><circle cx="76" cy="118" r="6"/><circle cx="56" cy="128" r="6"/></g>
+        </g>
+      </svg>
+    </span>
+    <h1>Koala Nihongo</h1>
+  </div>
+  <nav>
+    <button data-view="home" class="tab active">Home</button>
+    <button data-view="quiz" class="tab">Quiz</button>
+    <button data-view="stats" class="tab">Stats</button>
+  </nav>
+</header>
+
+<main id="view-home" class="view active">
+  <section class="card hero">
+    <h2>あいさつ30</h2>
+    <p>English ➜ Japanese 4-choice quiz with voice & sound effects.</p>
+    <div class="cta-row">
+      <button id="startBtn" class="primary">▶ Start the quiz</button>
+      <button id="unlockAudioBtn" class="ghost">🔊 Enable audio</button>
+    </div>
+    <p class="hint">If you hear no sound on iOS, tap “Enable audio”.</p>
+  </section>
+</main>
+
+<main id="view-quiz" class="view">
+  <section class="card">
+    <div class="quiz-head">
+      <div>Progress: <span id="progress">0/30</span></div>
+      <label class="toggle">
+        <input type="checkbox" id="voiceToggle" checked>
+        <span>Voice</span>
+      </label>
+      <label>Speed
+        <input type="range" id="voiceRate" min="0.7" max="1.2" value="0.95" step="0.05">
+      </label>
+    </div>
+
+    <div id="prompt" class="prompt">Loading…</div>
+    <div id="choices" class="choices"></div>
+
+    <div class="footer-row">
+      <button id="nextBtn" class="secondary">Next ▸</button>
+    </div>
+  </section>
+</main>
+
+<main id="view-stats" class="view">
+  <section class="card">
+    <h2>History</h2>
+    <div id="history"></div>
+  </section>
+</main>
+
+<footer class="copy">© Koala Nihongo</footer>
+<script src="app.js"></script>
+</body>
+</html>
